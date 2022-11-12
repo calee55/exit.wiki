@@ -10,3 +10,12 @@
 > Spring boot JSP (Front-End) <br/> 
 2. Nginx를 통해 Reverse Proxy 구조 구성
 > HTTPS 인증서 발급하여 적용
+
+# * 진행사항
+1. JPA 테이블 자동생성 확인
+> 개발환경에서만 사용되어야 함.
+2. docker에 spring project + mysql 연결 확인
+> todo - password 암호화 해야함
+3. Oauth 진행
+> Naver / Google Oauth 설정 생성 <br/>
+> todo - Oauth 실제 개발 전, Oauth 동작 및 개발 구조 파악
